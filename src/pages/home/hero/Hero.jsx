@@ -1,4 +1,5 @@
 import HeroImg from "../../../assets/hero-1.png";
+import { Link } from "react-router-dom";
 const Hero = () => {
   return (
     <div
@@ -24,15 +25,18 @@ const Hero = () => {
                 The best place to discover new learning resources,books,and courses.
             </p>
             <div className="w-full flex items-center gap-6">
-                <button className="md:w-fit w-1/2 bg-gradient-to-tr from-indigo-500
+                {/* <button className="md:w-fit w-1/2 bg-gradient-to-tr from-indigo-500
         via-sky-700 via-20% to-purple-700 text-neutral-50 cursor-pointer py-3
                 px-8 rounded-full font-semibold ease-in-out duration-300">
                     Get started
-                </button>
+                </button> */}
+                    <Link
+            to="/about">
                 <button className="md:w-fit w-1/2 border border-neutral-800 cursor-pointer py-3
                 text-neutral-800 px-8 rounded-full font-semibold ease-in-out duration-300">
                     Learn more
                 </button>
+                </Link>
             </div>
         </div>
         <div className="md:w-[50%] w-full aspect-square flex items-end justify-end">

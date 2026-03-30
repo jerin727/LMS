@@ -46,7 +46,7 @@ const Navbar = () => {
             <div className="flex items-center gap-2 md:pr-16 pr-0">
                 <Link to="/" className="text-lg font-semibold text-sky-700 flex items-center gap-x-2">
                     <FiBookOpen size={24} />
-                    LearnHub
+                    Care Hands Academy
                 </Link>
             </div>
 
@@ -109,9 +109,9 @@ const Navbar = () => {
                         <Link to="/signin" className="w-fit px-6 py-2 rounded-full md:text-base text-xl text-neutral-800 hover:text-transparent hover:bg-clip-text hover:bg-gradient-to-r from-indigo-500 via-sky-700 to-purple-700 font-medium bg-transparent transition-colors duration-200 cursor-pointer">
                             Sign In
                         </Link>
-                        <button className="w-fit bg-gradient-to-tr hover:bg-gradient-to-tl from-indigo-500 via-sky-700 via-20% to-purple-700 text-neutral-50 cursor-pointer py-2 px-6 rounded-xl text-base font-semibold ease-in-out duration-300">
+                        {/* <button className="w-fit bg-gradient-to-tr hover:bg-gradient-to-tl from-indigo-500 via-sky-700 via-20% to-purple-700 text-neutral-50 cursor-pointer py-2 px-6 rounded-xl text-base font-semibold ease-in-out duration-300">
                             Get Started
-                        </button>
+                        </button> */}
                     </div>
                 </div>
             </div>

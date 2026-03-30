@@ -19,9 +19,9 @@ const Category = () => {
       <div className="w-full grid md:grid-cols-4 grid-cols-1 md:gap-10 gap-5">
         <CategoryCard
           icon={<FaReact />}
-          gradientFrom={"from-indigo-500"}
+          gradientFrom={"from-indigo-500/20"}
           gradientVia={"via-sky-700/20 via-20%"}
-          gradientTo={"to-purple-700/20"}
+          gradientTo={"to-purple-700/30"}
           title={"React js"}
           description={"vcnvxncvncvhfsgbhsfg random text"}
         />
@@ -29,7 +29,7 @@ const Category = () => {
           icon={<FaReact />}
           gradientFrom={"from-indigo-500"}
           gradientVia={"via-sky-700/20 via-20%"}
-          gradientTo={"to-purple-700/20"}
+          gradientTo={"to-purple-700/30"}
           title={"React js"}
           description={"vcnvxncvncvhfsgbhsfg random text"}
         />
@@ -37,7 +37,7 @@ const Category = () => {
           icon={<FaReact />}
           gradientFrom={"from-indigo-500"}
           gradientVia={"via-sky-700/20 via-20%"}
-          gradientTo={"to-purple-700/20"}
+          gradientTo={"to-purple-700/30"}
           title={"React js"}
           description={"vcnvxncvncvhfsgbhsfg random text"}
         />
@@ -45,7 +45,7 @@ const Category = () => {
           icon={<FaReact />}
           gradientFrom={"from-indigo-500"}
           gradientVia={"via-sky-700/20 via-20%"}
-          gradientTo={"to-purple-700/20"}
+          gradientTo={"to-purple-700/30"}
           title={"React js"}
           description={"vcnvxncvncvhfsgbhsfg random text"}
         />

@@ -39,10 +39,7 @@ const ProgramsCard = ({
               <FaStar />
               {rating}
             </p>
-            <button className="w-8 h-8 flex items-center nustify-center cursor-pointer">
-              <IoMdHeartEmpty size={24} />
-            </button>
-          </div>
+        </div>
         </div>
         <Link
           to={"/programs/detail"}
